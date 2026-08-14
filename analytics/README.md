@@ -92,18 +92,21 @@ This project implements a complete analyst-to-data-scientist pipeline on the Tit
 
 ## Model Comparison Table
 
-| Model                | Accuracy | Precision | Recall | F1 | AUC |
-|-----------------------|----------|-----------|--------|----|-----|
-| Logistic Regression   | …        | …         | …      | …  | …   |
-| Decision Tree         | …        | …         | …      | …  | …   |
-| Random Forest         | …        | …         | …      | …  | …   |
 
-| Regression Model      | MAE      | RMSE      | R²     | Adj R² |
-|-----------------------|----------|-----------|--------|--------|
-| Linear Regression     | …        | …         | …      | …      |
+                 Model  Accuracy  Precision    Recall        F1       AUC
+0  Logistic Regression  0.798883   0.779661  0.666667  0.718750  0.819368
+1        Decision Tree  0.770950   0.705882  0.695652  0.700730  0.751449
+2        Random Forest  0.787709   0.746032  0.681159  0.712121  0.820487
 
-*(Fill in with actual results from your run.)*
 
+
+
+Regression metrics:          MAE                 RMSE                 R²                Adj R²
+ Linear Regression   18.870241307995844  30.920168541212256  0.38216458402264875  0.3606121857908806
+
+
+
+ 
 ---
 
 ## Final Recommendation
