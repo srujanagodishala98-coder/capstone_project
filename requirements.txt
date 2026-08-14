@@ -1,0 +1,22 @@
+packages required for the project:
+
+
+numpy
+pandas
+seaborn
+matplotlib
+joblib
+scikit-learn
+imbalanced-learn
+requests
+beautifulsoup4
+sqlite3-binary
+os
+glob2
+chromadb
+sentence-transformers
+fastapi
+pydantic
+typing-extensions
+
+
